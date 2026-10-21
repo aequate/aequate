@@ -17,11 +17,11 @@ provenance, and developer tools that people actually use.
 | **[Yardstick3D](https://github.com/aequate/Yardstick3D)** | Real-world scale for frozen 3D foundation models (VGGT, Depth Anything 3) from a cheap GNSS receiver | Trajectory error 16–44 m → 1.5–3.9 m on held-out drone flights |
 | **[Git4Me](https://github.com/aequate/git4me)** | Desktop Git client where history is an editable timeline: commits are clips, branches are tracks | v1.0 · Rust, Tauri 2, React |
 | **[dance-sync-cv](https://github.com/aequate/dance-sync-cv)** | Measures timing spread between dancers from a single wide-angle 4K video | Recovers a 50 ms lag to within 20 ms |
-| **MedShift** <sub>private</sub> | How clinical LLMs fail under deployment shift: region, language, skin tone | Triage accuracy 58.1% → 71.9% under a preregistered analysis |
-| **Kymra** <sub>private</sub> | Finds, verifies and ranks scholarships and research programmes you are actually eligible for | ~70k lines of Python, 3,300+ tests |
+| **MedShift** <sub>private</sub> | How clinical LLMs fail under deployment shift: country, Arabic, code-switching | V1 (Qwen3.5-9B LoRA, preregistered): triage 58.1% → 71.9%, Top-1 diagnosis −5.4 pp (n.s.) |
+| **Kymra** <sub>private</sub> | Finds, verifies and ranks scholarships and research programmes you are actually eligible for | ~98k lines of Python, 4,000+ tests |
 | **[The Observer Effect](https://github.com/aequate/TheObserverEffect)** | First-person Unity horror game with a gaze-driven stalker and CCTV monitors | Team project |
 
-More, including an F1 telemetry → behaviour-cloning stack and three verification tools, in the [CV](Amro_Taha_CV.pdf).
+More, including a Gemma 4 coding-agent study, an F1 telemetry → behaviour-cloning stack and systems and verification tools, in the [CV](Amro_Taha_CV.pdf).
 
 ## Next up
 
